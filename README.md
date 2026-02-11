@@ -8,14 +8,14 @@ Python ile geliştirilmiş, Ramazan ayına özel kapsamlı bir Telegram botu. Bu
 * **🕋 İbadet Takibi:** Teravih, Cüz ve Vakit Namazlarını kaydetme özelliği.
 * **🏆 Liderlik Tablosu:** Kullanıcılar arasında tatlı bir rekabet ortamı (Seri ve Puanlama sistemi).
 * **📅 Günlük İçerik:** Ramazan'ın her günü için özel seçilmiş bir Ayet ve bir Hadis paylaşımı.
-* **🔥 Seri (Streak) Takibi:** Zinciri kırmadan ibadet devamlılığı sağlama.
+* **🔥 Seri Takibi:** Zinciri kırmadan ibadet devamlılığı sağlama.
 * **📊 İstatistikler:** Kaza borçları ve toplam ibadet raporları.
 
 ## 🛠️ Teknolojiler
 
 * **Dil:** Python 3.10+
 * **Kütüphaneler:** `python-telegram-bot`, `requests`, `asyncio`
-* **Veritabanı:** JSON (Hafif ve taşınabilir veri yapısı)
+* **Veritabanı:** JSON 
 * **API:** Aladhan Prayer Times API
 * **Platform:** Telegram Bot API
 
